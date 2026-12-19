@@ -3,9 +3,9 @@ layout: default
 ---
 {@io.quarkiverse.roq.frontmatter.runtime.model.Page page}
 {@io.quarkiverse.roq.frontmatter.runtime.model.Site site}
-<section class="page-banner">
+<section class="title-block">
   <div class="container">
-    {#if page.data.eyebrow??}<p class="eyebrow">{=page.data.eyebrow}</p>{/if}
+    {#if page.data.eyebrow??}<p class="label">{=page.data.eyebrow}</p>{/if}
     <h1>{=page.title}</h1>
     {#if page.description}<p class="lead">{=page.description}</p>{/if}
   </div>

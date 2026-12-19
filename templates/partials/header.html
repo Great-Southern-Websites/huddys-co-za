@@ -1,21 +1,19 @@
 {@io.quarkiverse.roq.frontmatter.runtime.model.Site site}
+{@io.quarkiverse.roq.frontmatter.runtime.model.Page page}
 <header class="site-header">
   <div class="container bar">
     <a class="brand" href="{=site.url}">
-      <!-- BUILDER: replace with the logo, or leave a wordmark if there is none.
-           Two images, one per theme, and main.css swaps them:
-             <img class="logo-light" src="{=site.url('images/logo.png')}" alt="Huddy's Bakery">
-             <img class="logo-dark" src="{=site.url('images/logo-dark.png')}" alt="Huddy's Bakery">
-           Both carry the name: only one is ever visible, and a hidden image is not
-           announced, so the link has exactly one name in either theme. -->
-      <span class="brand-name">Huddy's Bakery</span>
+      <img class="logo-light" src="{=site.url('images/logo.webp')}" alt="Huddy's Bakery" width="798" height="570">
+      <img class="logo-dark" src="{=site.url('images/logo-dark.webp')}" alt="Huddy's Bakery" width="798" height="570">
     </a>
     <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle menu">
     <label for="nav-toggle" class="nav-toggle"><span></span></label>
     <nav class="site-nav" aria-label="Main navigation">
       <ul>
-        <!-- BUILDER: one <li> per page, mirroring the original site's navigation -->
-        <li><a href="{=site.url}">Home</a></li>
+        <li><a href="{=site.url}"{#if page.url.isActive(site.url.path)} aria-current="page"{/if}>Home</a></li>
+        <li><a href="{=site.url('bakery')}"{#if page.url.isActive(site.url('bakery').path)} aria-current="page"{/if}>Bakery</a></li>
+        <li><a href="{=site.url('baking-products')}"{#if page.url.isActive(site.url('baking-products').path)} aria-current="page"{/if}>Baking Products</a></li>
+        <li><a href="{=site.url('contact')}"{#if page.url.isActive(site.url('contact').path)} aria-current="page"{/if}>Contact Us</a></li>
       </ul>
     </nav>
   </div>

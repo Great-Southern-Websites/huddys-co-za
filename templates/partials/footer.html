@@ -1,12 +1,35 @@
 {@io.quarkiverse.roq.frontmatter.runtime.model.Site site}
 <footer class="site-footer">
   <div class="container footer-grid">
-    <div>
-      <p class="footer-brand">Huddy's Bakery</p>
-      <!-- BUILDER: address, phone, email, hours from the original site -->
+    <div class="footer-brand">
+      <img src="{=site.url('images/logo-dark-720.webp')}" srcset="{=site.url('images/logo-dark-480.webp')} 480w, {=site.url('images/logo-dark-720.webp')} 720w" sizes="100vw" alt="" width="798" height="570" data-no-zoom>
+      <p>Wholesale baked goods and baking products for cafés, restaurants and retailers since 2008.</p>
     </div>
     <div>
-      <!-- BUILDER: footer navigation -->
+      <h2>Mokopane branch</h2>
+      <address>37 Brahman Street,<br>Industrial Area, Mokopane</address>
+      <p><a class="footer-phone" href="tel:+27154916339">015 491 6339</a></p>
+      <ul>
+        <li><a href="mailto:sales@huddys.co.za">sales@huddys.co.za</a></li>
+        <li><a href="mailto:bakerysales@huddys.co.za">bakerysales@huddys.co.za</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Pretoria branch</h2>
+      <address>410 Sakabuka Avenue,<br>Derdepoort, Pretoria</address>
+      <p><a class="footer-phone" href="tel:+27128080009">012 808 0009</a></p>
+      <ul>
+        <li><a href="mailto:pretoria@huddys.co.za">pretoria@huddys.co.za</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Pages</h2>
+      <ul>
+        <li><a href="{=site.url}">Home</a></li>
+        <li><a href="{=site.url('bakery')}">Bakery</a></li>
+        <li><a href="{=site.url('baking-products')}">Baking Products</a></li>
+        <li><a href="{=site.url('contact')}">Contact Us</a></li>
+      </ul>
     </div>
   </div>
   <div class="container footer-bottom">
