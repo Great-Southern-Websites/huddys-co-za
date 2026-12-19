@@ -1,5 +1,5 @@
 {@io.quarkiverse.roq.frontmatter.runtime.model.Site site}
-<!-- Structured data for search engines (schema.org): the business and its two branches.
+<!-- Structured data for search engines (schema.org): the business and its branches.
      Keep it accurate when contact details or locations change. -->
 <script type="application/ld+json">
 {|{
@@ -12,7 +12,7 @@
       "url": "|}{=site.url.absolute}{|",
       "logo": "|}{=site.url('images/logo.png').absolute}{|",
       "image": "|}{=site.url('images/logo.png').absolute}{|",
-      "description": "Huddy's Bakery supplies freshly baked goods and baking products to cafés, restaurants and retailers from branches in Mokopane and Pretoria.",
+      "description": "Huddy's Bakery supplies freshly baked goods and baking products to cafés, restaurants and retailers from branches in Mokopane, Pretoria and George.",
       "foundingDate": "2008",
       "telephone": "+27 15 491 6339",
       "email": "sales@huddys.co.za"
@@ -48,6 +48,21 @@
         "streetAddress": "410 Sakabuka Avenue, Derdepoort",
         "addressLocality": "Pretoria",
         "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      }
+    },
+    {
+      "@type": "Bakery",
+      "@id": "|}{=site.url.absolute}{|#george",
+      "name": "Huddy's Bakery George",
+      "url": "|}{=site.url('contact').absolute}{|",
+      "image": "|}{=site.url('images/logo.png').absolute}{|",
+      "parentOrganization": { "@id": "|}{=site.url.absolute}{|#business" },
+      "telephone": "+27 83 625 4857",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1 Main Street",
+        "addressLocality": "George",
         "addressCountry": "ZA"
       }
     }

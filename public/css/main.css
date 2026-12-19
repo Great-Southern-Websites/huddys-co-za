@@ -303,7 +303,7 @@ h2.ruled::after { content: ""; display: block; width: 3rem; height: 3px; backgro
 .site-footer a:hover { color: var(--footer-soft); }
 .site-footer :focus-visible { outline-color: #FFFFFF; }
 .footer-grid { display: grid; gap: 2rem; padding-block: 3rem 2rem; }
-@media (min-width: 720px) { .footer-grid { grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 2.5rem; } }
+@media (min-width: 720px) { .footer-grid { grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 2.5rem; } }
 .footer-brand img { height: 3.5rem; width: auto; margin-bottom: 1rem; }
 .footer-grid h2 { color: inherit; font-size: 0.85rem; letter-spacing: 0.14em; margin-bottom: 0.75rem; }
 .footer-grid p { margin: 0 0 0.5rem; color: var(--footer-soft); }
