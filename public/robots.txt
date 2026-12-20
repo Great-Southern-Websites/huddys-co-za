@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://live.greatsouthern.website/huddys-co-za/sitemap.xml
+Sitemap: https://huddysgeorge.greatsouthern.website/sitemap.xml
